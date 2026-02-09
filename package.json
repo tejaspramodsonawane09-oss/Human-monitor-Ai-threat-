@@ -1,0 +1,23 @@
+{
+  "name": "explain-alert-ai",
+  "version": "1.0.0",
+  "description": "Explainable & Accountable AI Alert System for Policing and Public Safety",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n s,c -c blue,green \"npm run server\" \"npm run client\"",
+    "server": "node server/index.js",
+    "client": "npm run dev --prefix client",
+    "start:server": "node server/index.js",
+    "start:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "install:all": "npm install && cd client && npm install"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
